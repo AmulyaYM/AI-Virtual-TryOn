@@ -44,3 +44,20 @@ This project aims to enhance the online shopping experience by helping users vis
 ---
 
 ## Project Structure
+AI-Virtual-TryOn/
+│
+├── static/
+│ ├── css/
+│ ├── images/
+│ └── uploads/
+│
+├── templates/
+│ ├── index.html
+│ ├── result.html
+│ └── about.html
+│
+├── models/
+│
+├── app.py
+├── requirements.txt
+└── README.md
